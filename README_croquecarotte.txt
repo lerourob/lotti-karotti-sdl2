@@ -2,7 +2,7 @@ CROQUE CAROTTE (C++ / SDL2)
 =============================================================================
 
 Une adaptation numérique du célèbre jeu de société de Ravensburger.
-Développé en langage C avec la bibliothèque graphique SDL2. (Source : Ravensburger)
+Développé en langage C++ avec la bibliothèque graphique SDL2. (Source : Ravensburger)
 
 BUT DU JEU 
 -----------------------------------------------------------------------------
@@ -84,14 +84,14 @@ INSTALLATION ET COMPILATION
 
 STRUCTURE DU PROJET
 --------------------------------------------------------------------------------
-main.c           : Point d'entrée, boucle principale.
-u1-interface.h/c : Structures de données et initialisation.
-u2-dessin.h/c    : Fonctions d'affichage et dessins (SDL_Renderer).
-u3-callbacks.h/c : Gestion des événements (clics, IA, logique).
-u4-fonctions.h/c : Logique du jeu (déplacements, règles).
-image/          : Dossier contenant les images et textures.
-musique/            : Dossier contenant les musiques et bruitages.
-police/         : Dossier contenant les polices d'écriture (.ttf).
+main.cpp           : Point d'entrée, boucle principale.
+u1-interface.h/cpp : Structures de données et initialisation.
+u2-dessin.h/cpp    : Fonctions d'affichage et dessins (SDL_Renderer).
+u3-callbacks.h/cpp : Gestion des événements (clics, IA, logique).
+u4-fonctions.h/cpp : Logique du jeu (déplacements, règles).
+image/             : Dossier contenant les images et textures.
+musique/           : Dossier contenant les musiques et bruitages.
+police/            : Dossier contenant les polices d'écriture (.ttf).
 
 CRÉDITS
 --------------------------------------------------------------------------------
